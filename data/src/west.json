@@ -76,7 +76,12 @@
     {"n": 3, "sp": ["Bachforelle", "Seeforelle"], "w": ["neuch"], "t": "Forellen pro Tag (Neuenburgersee, 30 pro Jahr)"},
     {"n": 8, "sp": ["Felchen"], "w": ["neuch"], "t": "Felchen pro Tag (Neuenburgersee)"},
     {"n": 7, "sp": ["Hecht"], "w": ["neuch"], "t": "Hechte pro Tag (Neuenburgersee)"},
-    {"n": 80, "sp": ["Egli (Flussbarsch)"], "w": ["neuch"], "t": "Egli pro Tag (Neuenburgersee)"}
+    {"n": 80, "sp": ["Egli (Flussbarsch)"], "w": ["neuch"], "t": "Egli pro Tag (Neuenburgersee)"},
+    {"n": 70, "sp": ["Egli (Flussbarsch)"], "w": ["morat"], "t": "Egli pro Tag (Murtensee, 1500 pro Jahr)"},
+    {"n": 8, "sp": ["Felchen"], "w": ["morat"], "t": "Felchen pro Tag (Murtensee, 100 pro Jahr)"},
+    {"n": 5, "sp": ["Hecht"], "w": ["morat"], "t": "Hechte pro Tag (Murtensee, 100 pro Jahr)"},
+    {"n": 5, "sp": ["Zander"], "w": ["morat"], "t": "Zander pro Tag (Murtensee, 50 pro Jahr)"},
+    {"n": 2, "sp": ["Bachforelle", "Seeforelle", "Regenbogenforelle"], "w": ["morat"], "t": "Forellen pro Tag (Murtensee, 20 pro Jahr)"}
   ],
   "notes": [
     "Widerhaken in Freiburger Fliessgewässern und Grenzgewässern verboten; in Seen/Broyekanal nur mit Sachkundenachweis.",
@@ -240,7 +245,12 @@
     {"n": 600, "per": "Jahr", "sp": ["Egli (Flussbarsch)"], "w": ["joux"], "t": "Egli pro Jahr (Joux, Brenet, Ter)"},
     {"n": 8, "sp": ["Felchen"], "w": ["joux"], "t": "Felchen pro Tag (Joux, Brenet, Ter)"},
     {"n": 7, "sp": ["Hecht"], "w": ["neuch"], "t": "Hechte pro Tag (Neuenburgersee)"},
-    {"n": 80, "sp": ["Egli (Flussbarsch)"], "w": ["neuch"], "t": "Egli pro Tag (Neuenburgersee)"}
+    {"n": 80, "sp": ["Egli (Flussbarsch)"], "w": ["neuch"], "t": "Egli pro Tag (Neuenburgersee)"},
+    {"n": 70, "sp": ["Egli (Flussbarsch)"], "w": ["morat"], "t": "Egli pro Tag (Murtensee, 1500 pro Jahr)"},
+    {"n": 8, "sp": ["Felchen"], "w": ["morat"], "t": "Felchen pro Tag (Murtensee, 100 pro Jahr)"},
+    {"n": 5, "sp": ["Hecht"], "w": ["morat"], "t": "Hechte pro Tag (Murtensee, 100 pro Jahr)"},
+    {"n": 5, "sp": ["Zander"], "w": ["morat"], "t": "Zander pro Tag (Murtensee, 50 pro Jahr)"},
+    {"n": 2, "sp": ["Bachforelle", "Seeforelle", "Regenbogenforelle"], "w": ["morat"], "t": "Forellen pro Tag (Murtensee, 20 pro Jahr)"}
   ],
   "notes": [
     "Widerhaken verboten; ab 1.1.2026 auch Doppel- und Drillingshaken in Flüssen verboten (Ausnahmen einzelne Seen/Weiher mit Sachkundenachweis).",

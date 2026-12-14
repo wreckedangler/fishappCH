@@ -245,6 +245,10 @@
     ]
   },
   "prot": ["Strömer", "Bitterling", "Bachneunauge", "Nase", "Lachs"],
+  "lim": [
+    {"n": 1, "sp": ["Bachforelle", "Seeforelle", "Regenbogenforelle", "Äsche"], "t": "Edelfisch (Forelle oder Äsche) pro Tag (§ 16 Abs. 1, seit 1.1.2026)"},
+    {"n": 3, "sp": ["Hecht", "Zander"], "w": ["rhein"], "t": "Hechte oder Zander pro Tag im Rhein (§ 16 Abs. 2)"}
+  ],
   "notes": [
     "Zusätzlich geschützt: Schneider, Groppe, Moderlieschen, Steinbeisser, sowie alle Flusskrebse.",
     "Trüsche: ab 50 cm, Schonzeit 1.11.–Ende Februar.",

@@ -88,10 +88,10 @@
   ]
 },
 "TG": {
-  "updated": "2026-01-01",
+  "updated": "2026-12-01",
   "src": [
     ["Fischereiverordnung Thurgau (RB 923.11), Stand 1.1.2023", "https://www.rechtsbuch.tg.ch/api/de/versions/2593/pdf_file_with_annexes"],
-    ["Bestimmungen Sportfischerei Bodensee-Obersee 2026 (TG), Stand Dezember 2025", "https://jfv.tg.ch/public/upload/assets/183282/Bestimmungen%20Sportfischerei%20Bodensee%20Obersee%202026.pdf?fp=1"],
+    ["Bestimmungen Sportfischerei Bodensee-Obersee 2027 (TG), Stand Dezember 2026, in Kraft ab 1.1.2027", "https://jfv.tg.ch/public/upload/assets/194184/Bestimmungen%20Sportfischerei%20Bodensee-Obersee%202027.pdf?fp=1"], ["IBKF-Beschlüsse 2026 (Stand 23.9.2026)", "https://ibkf.org/wp-content/uploads/2026/09/Beschluesse-nach-IBKF-2026.pdf"],
     ["Vereinbarung TG/SG über die Grenzgewässer", "https://www.lexfind.ch/tol/24463/de"]
   ],
   "w": [
@@ -114,7 +114,7 @@
       {"w": ["grenz"], "slot": [[30, null]], "schon": [[1, 1], [4, 30]]},
       {"slot": [[35, null]], "schon": [[2, 1], [4, 20]]}
     ],
-    "Felchen": [{"w": ["obersee"], "prot": true, "t": "Felchen im Bodensee-Obersee ganzjährig geschont"}],
+    "Felchen": [{"w": ["obersee"], "schon": [[8, 31], [5, 1]], "t": "Ab 1.1.2027: Fang 1.5. (12 Uhr) bis 31.8. (12 Uhr), kein Mindestmass, max. 3 pro Tag, Entnahmepflicht (IBKF)"}],
     "Saibling": [{"w": ["obersee"], "schon": [[11, 1], [12, 31]]}],
     "Hecht": [
       {"w": ["obersee"], "t": "Keine Schonzeit, kein Mindestmass im Obersee"},
@@ -133,7 +133,8 @@
   "prot": ["Nase", "Lachs", "Bachneunauge", "Bitterling", "Strömer"],
   "lim": [
     {"n": 30, "sp": ["Egli (Flussbarsch)"], "w": ["obersee"], "t": "Egli pro Tag (Obersee)"},
-    {"n": 5, "sp": ["Saibling"], "w": ["obersee"], "t": "Seesaiblinge pro Tag (Obersee)"}
+    {"n": 5, "sp": ["Saibling"], "w": ["obersee"], "t": "Seesaiblinge pro Tag (Obersee)"},
+    {"n": 3, "sp": ["Felchen"], "w": ["obersee"], "t": "Felchen pro Tag (Obersee, ab 1.1.2027)"}
   ],
   "notes": [
     "Widerhaken verboten – Ausnahmen Bodensee-Obersee sowie Untersee mit Sachkundenachweis.",
@@ -141,17 +142,17 @@
     "Lebende Köderfische verboten.",
     "Freiangelei vom Ufer am Bodensee-Obersee, Untersee und Rhein.",
     "Obersee: Seeforellen-Schongebiete (Goldach-, Steinachmündung, Luxburger Bucht, Güttingen) 1.11.–31.1. gesperrt.",
-    "Bodensee-Obersee 2027: Gemäss IBKF-Beschluss (Juni 2026) Felchen-Angelfischerei 1.5.–31.8.2027 mit max. 3 Felchen pro Tag vorgesehen – amtliche Bestimmungen 2027 noch nicht publiziert."
+    "Bodensee-Obersee ab 1.1.2027: Felchen 1.5.–31.8. mit max. 3 pro Tag, alle gefangenen Felchen anlanden; beim Bootsangeln mit mehr als einer Anbissstelle 31.8.–1.5. Einzelhaken mind. 6 mm Hakenweite. Felchenregelung befristet bis 31.12.2028."
   ]
 },
 "SG": {
-  "updated": "2026-04-01",
+  "updated": "2026-12-01",
   "src": [
     ["Fischereiverordnung St. Gallen (sGS 854.11), Stand 1.4.2026", "https://www.gesetzessammlung.sg.ch/api/de/versions/3883/pdf_file_with_annexes"],
     ["Ausführungsbestimmungen Walensee (2010)", "https://www.lexfind.ch/tol/15960/de"],
     ["Ausführungsbestimmungen Zürichsee und Obersee, ab 1.1.2026", "https://www.notes.zh.ch/appl/zhlex_r.nsf/WebView/68E4A5E47CF28E5BC1258DA70021F932/$File/923.721_13.7.07_132.pdf"],
     ["Ausführungsbestimmungen Linthkanal, Stand 1.1.2025", "https://www.lexfind.ch/tolv/249148/de"],
-    ["Bestimmungen Sportfischerei Bodensee-Obersee 2026, Stand Dezember 2025", "https://jfv.tg.ch/public/upload/assets/183282/Bestimmungen%20Sportfischerei%20Bodensee%20Obersee%202026.pdf?fp=1"]
+    ["Bestimmungen Sportfischerei Bodensee-Obersee 2027 (TG), Stand Dezember 2026, in Kraft ab 1.1.2027", "https://jfv.tg.ch/public/upload/assets/194184/Bestimmungen%20Sportfischerei%20Bodensee-Obersee%202027.pdf?fp=1"], ["IBKF-Beschlüsse 2026 (Stand 23.9.2026)", "https://ibkf.org/wp-content/uploads/2026/09/Beschluesse-nach-IBKF-2026.pdf"]
   ],
   "w": [
     ["alpenrhein", "Alpenrhein"],
@@ -189,11 +190,11 @@
     "Äsche": [
       {"w": ["zuerichsee"], "prot": true, "t": "Im Zürichsee/Obersee ganzjährig geschützt"},
       {"w": ["walensee"], "slot": [[32, null]], "schon": [[2, 1], [5, 31]]},
-      {"w": ["linth"], "slot": [[32, null]], "schon": [[1, 1], [5, 31]]},
+      {"w": ["linth"], "slot": [[35, null]], "schon": [[1, 1], [5, 31]]},
       {"slot": [[35, null]], "schon": [[2, 1], [4, 30]]}
     ],
     "Felchen": [
-      {"w": ["bodensee"], "prot": true, "t": "Felchen im Bodensee-Obersee ganzjährig geschont"},
+      {"w": ["bodensee"], "schon": [[8, 31], [5, 1]], "t": "Ab 1.1.2027: Fang 1.5. (12 Uhr) bis 31.8. (12 Uhr), kein Mindestmass, max. 3 pro Tag, Entnahmepflicht (IBKF)"},
       {"w": ["zuerichsee"], "slot": [[25, null]], "schon": [[11, 20], [12, 31]]},
       {"w": ["walensee"], "slot": [[28, null]], "schon": [[11, 20], [12, 31]], "t": "Blalig (Grossfelchen); Albeli ohne Mindestmass"},
       {"w": ["linth"], "slot": [[25, null]], "schon": [[12, 1], [1, 31]]},
@@ -223,7 +224,8 @@
     {"n": 5, "sp": ["Saibling"], "w": ["zuerichsee", "bodensee"], "t": "Seesaiblinge pro Tag"},
     {"n": 5, "sp": ["Hecht"], "w": ["zuerichsee", "walensee"], "t": "Hechte pro Tag"},
     {"n": 50, "sp": ["Egli (Flussbarsch)"], "w": ["zuerichsee"], "t": "Egli pro Tag (Zürichsee)"},
-    {"n": 30, "sp": ["Egli (Flussbarsch)"], "w": ["bodensee"], "t": "Egli pro Tag (Bodensee)"}
+    {"n": 30, "sp": ["Egli (Flussbarsch)"], "w": ["bodensee"], "t": "Egli pro Tag (Bodensee)"},
+    {"n": 3, "sp": ["Felchen"], "w": ["bodensee"], "t": "Felchen pro Tag (Bodensee-Obersee, ab 1.1.2027)"}
   ],
   "notes": [
     "Widerhaken verboten; mit Sachkundenachweis in Seen und Stauseen beim Hegenen- und Schleppangeln erlaubt.",
@@ -231,7 +233,7 @@
     "Nachtfischverbot: Sommerzeit 23–4 Uhr, sonst 19–6 Uhr.",
     "Lebende Köderfische verboten.",
     "Zusätzlich geschützt: Schneider, Moderlieschen, Stein- und Dohlenkrebs, Bach- und Teichmuschel. Edelkrebs ab 12 cm, Schonzeit 1.10.–31.7.",
-    "Bodensee-Obersee 2027: Gemäss IBKF-Beschluss (Juni 2026) Felchen-Angelfischerei 1.5.–31.8.2027 mit max. 3 Felchen pro Tag vorgesehen – amtliche Bestimmungen 2027 noch nicht publiziert.",
+    "Bodensee-Obersee ab 1.1.2027: Felchen 1.5.–31.8. mit max. 3 pro Tag, alle gefangenen Felchen anlanden; beim Bootsangeln mit mehr als einer Anbissstelle 31.8.–1.5. Einzelhaken mind. 6 mm Hakenweite. Felchenregelung befristet bis 31.12.2028.",
     "Walensee: Fischereiverbot an den Mündungen von Seez und Glarner Linth 1.9.–25.12. Linthkanal: befristetes Schongebiet 2025–2027 beachten."
   ]
 },
@@ -324,7 +326,7 @@
     ],
     "Äsche": [
       {"w": ["walensee"], "slot": [[32, null]], "schon": [[2, 1], [5, 31]]},
-      {"w": ["linth"], "slot": [[32, null]], "schon": [[1, 1], [5, 31]]},
+      {"w": ["linth"], "slot": [[35, null]], "schon": [[1, 1], [5, 31]]},
       {"slot": [[35, null]], "schon": [[1, 1], [4, 30]]}
     ],
     "Felchen": [
@@ -356,17 +358,18 @@
     "Krebsfang und lebende Köderfische verboten.",
     "Freiangelrecht vom Ufer am Walensee und Klöntalersee.",
     "Eisfischen: in den Eisfischgewässern Forellen-Schonzeit 15.1.–Ende Februar aufgehoben. Fangzeit 1.5.–31.12. gilt laut Verordnung für Obersee und Talalpsee; Oberblegisee ist dort nicht genannt – vor Ort prüfen.",
-    "Linthkanal: Äsche gemäss Glarner Fassung (Stand 1.1.2025) 35 cm und 1.1.–31.5., Schwyzer Fassung nennt 32 cm – strengeren Wert beachten."
+    "Linthkanal: Äsche 35 cm, Schonzeit 1.1.–31.5. (Ausführungsbestimmungen Linthkanal, Stand 1.1.2025, Art. 9); ältere Schwyzer Fassung nannte 32 cm. Max. 100 Edelfische pro Jahr (Art. 11)."
   ]
 },
 "GR": {
   "updated": "2026-01-01",
   "src": [
-    ["Fischereibetriebsvorschriften Graubünden 2026 (FBV)", "https://www.gr.ch/DE/institutionen/verwaltung/diem/ajf/recht/Documents/Vorschriften%20und%20Karten/FBV%202026%20DE.pdf"]
+    ["Fischereibetriebsvorschriften Graubünden 2026 (FBV)", "https://www.gr.ch/DE/institutionen/verwaltung/diem/ajf/recht/Documents/Vorschriften%20und%20Karten/FBV%202026%20DE.pdf"],
+    ["FBV Graubünden (BR 760.155), Stand 1.1.2026, Anhang 1 und Art. 3, 15", "https://gr.lexwork.naz.ch/de/dta/760.155.pdf"]
   ],
   "w": [
     ["fluss", "Fliessgewässer (Grundmass)"],
-    ["fenster", "Fliessgewässer mit Fangfenster (Vorderrhein 103–108, Moesa 804–806, Inn 405–413 u.a.)"],
+    ["fenster", "Fliessgewässer mit Fangfenster (Vorderrhein 103–108, Inn 405–413)"],
     ["alpenrhein", "Alpenrhein (301–305)"],
     ["moesa_inn", "Moesa-Einzugsgebiet, Inn unterhalb S-chanf (Äsche geschützt)"],
     ["see", "Seen"]
@@ -378,7 +381,8 @@
   ],
   "sp": {
     "Forelle": [
-      {"w": ["fenster", "alpenrhein"], "slot": [[26, 34], [50, null]], "t": "Ab 50 cm in grossen Flüssen ab 15.7. geschont", "chk": false},
+      {"w": ["fenster"], "slot": [[26, 34], [50, null]], "t": "Ab 50 cm in grossen Flüssen ab 15.7. geschont"},
+      {"w": ["alpenrhein"], "slot": [[26, null]], "t": "Forellen ab 50 cm ab 15.7. geschont (Art. 15 FBV)"},
       {"w": ["see"], "slot": [[24, null]]},
       {"slot": [[24, null]], "t": "Gewässerspezifische Masse gemäss Anhang 1 FBV beachten"}
     ],
@@ -406,9 +410,9 @@
     "Widerhaken in Graubünden verboten (auch mitführen).",
     "Nur 1 Rute; max. 3 Hakenspitzen pro Köder.",
     "Nachtfischverbot 23–5 Uhr.",
-    "Ganzjährig geschützt: Nase, Groppe, Strömer, Aal, Bartgrundel, Dohlen- und Edelkrebs.",
+    "Ganzjährig geschützt: Nase, Groppe, Strömer, Aal, Strigione, Bartgrundel, Dohlen- und Edelkrebs (Art. 3 FBV).",
     "Viele Gewässer haben eigene Masse – interaktive Fischereikarte des AJF prüfen.",
-    "Zu prüfen: Gemäss FBV 2026 Anhang 1 gilt im Alpenrhein (301–305) und in der Moesa (804–806) offenbar ein Mindestmass 26 cm statt Fangfenster; Forellen ab 50 cm dort ab 15.7. geschont (Art. 15). Bis zur Bestätigung gilt hier das strengere Fangfenster."
+    "Moesa: Forelle Mindestmass 26 cm (803–806) bzw. 24 cm (801–802), kein Fangfenster; in 804–806 Forellen ab 50 cm ab 15.7. geschont (FBV Anhang 1, Art. 15). Zwischen Pont del Sass und Pont Poént max. 2 Edelfische pro Tag (Art. 22)."
   ]
 }
 }
